@@ -8,7 +8,7 @@ app = FastAPI()
 def home():     
     return {"message": "Hello world!"}
 
-@app.get("/about")
+@app.get("/About")
 def about():
     return {"message": "Welcome to about page"}
 
@@ -18,3 +18,13 @@ def std():
             "age": 19,
             "address": "kathmandu"
             }
+
+@app.get("/Products")
+def product():
+    return {
+        "Product_name": "Laptop",
+        "Product_brand": "Lenovo",
+        "Product_size": "1500*1400"
+
+
+    }
